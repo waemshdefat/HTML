@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+<!--Heading Tags !-->
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</h6>
+<!--First Paragraph !-->
+<p>
+This First Paragraph
+contains a lot of lines and         spaces;
+in the source code,
+but the browser
+ignores it.
+</p>
+<!--Second Paragraph !-->
+<p>
+This  Second Paragraph<br>
+contains a lot of lines and &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;spaces;<br>
+in the source code,<br>
+but the browser<br>
+ignores it.
+</p>
+<!--Third Paragraph !-->
+<pre>This Third Paragraph
+contains a lot of lines and         spaces;
+in the source code,
+but the browser
+ignores it.</pre>
+<!--Fourth Paragraph !-->
+<p style="border:7px green dashed;color:yellow;
+font-family:verdana;font-size:100%;text-align:center;
+background-color:blue">
+This Fourth Paragraph<br>
+contains a lot of lines and &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;spaces;<br>
+in the source code,<br>
+but the browser<br>
+ignores it.
+</p>
+<!--Format Tags !-->
+<p style="border:5px red double">
+HTML<b>HTML</b>
+And<strong>And</strong>
+JS<i>JS</i>
+Lab<em>Lab</em>
+Second<u>Second</u>
+Second<ins>Second</ins>
+Semseter<s>Semester</s>
+2020<del>2020</del>
+IS<small>IS</small>
+Dept<big>Dept</big>
+<mark>IT collage</mark>
+X<sup>2</sup>
+X<sub>2</sub>
+</p>
+<!--Special Characters !-->
+<p style="border:5px green dotted;">&copy; &nbsp; &sum; &reg; &lt;body&gt;</p>
+<!--Nested List !-->
+<ul style="list-style-type:square;">
+<li>CS</li>
+<ol style="list-style:upper-roman"> 
+<li>C++</li>
+<li>Java</li>
+</ol>
+<li>CIS</li>
+<ol style="list-style-type:lower-alpha">
+<li>oracle</li>
+<li>VB</li>
+</ol>
+<li>MIS</li>
+<dt>ASP</dt>
+<dd>-Active Server Page</dd>
+</dl>
+</ul>
+</body>
+</html>
